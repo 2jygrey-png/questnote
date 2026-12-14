@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://2jygrey-png.github.io/questnote/sitemap.xml
